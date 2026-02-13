@@ -1,0 +1,112 @@
+[
+    {
+        "question": "Texts that are enclosed on a <title> tag are all displayed in which part of the browser?",
+        "options": [
+            "Tab",
+            "Title Bar",
+            "Menu Bar",
+            "Tool Bar"
+        ],
+        "answer": "Title Bar",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "Tags that can stand alone are called…",
+        "options": [
+            "Empty Tag",
+            "Markup Tag",
+            "Container Tag",
+            "Standalone Tag"
+        ],
+        "answer": "Empty Tag",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "Which tag is used to create body text in HTML?",
+        "options": [
+            "HEAD",
+            "BODY",
+            "TITLE",
+            "TEXT"
+        ],
+        "answer": "BODY",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "Outlook Express is _________",
+        "options": [
+            "E-Mail Client",
+            "Browser",
+            "Search Engine",
+            "None of the above"
+        ],
+        "answer": "E-Mail Client",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "What is a search engine?",
+        "options": [
+            "A hardware component ",
+            "A machinery engine that search data",
+            "A web site that searches anything",
+            "A program that searches engines"
+        ],
+        "answer": "A web site that searches anything",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "What does the .com domain represents?",
+        "options": [
+            "Network",
+            "Education",
+            "Commercial",
+            "None of the above"
+        ],
+        "answer": "Commercial",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "In Satellite based communication, VSAT stands for?",
+        "options": [
+            "Very Small Aperture Terminal",
+            "Varying Size Aperture Terminal",
+            "Very Small Analog Terminal",
+            "None of the above"
+        ],
+        "answer": "Very Small Aperture Terminal",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "What is the full form of TCP/IP?",
+        "options": [
+            "Telephone call protocol / international protocol",
+            "Transmission control protocol / internet protocol",
+            "Transport control protocol / internet protocol",
+            "None of the above"
+        ],
+        "answer": "Transmission control protocol / internet protocol",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "What is the full form of HTML?",
+        "options": [
+            "Hyper text marking language",
+            "Hyphenation text markup language",
+            "Hyper text markup language",
+            "Hyphenation test marking language"
+        ],
+        "answer": "Hyper text markup language",
+        "chosenAnswer": ""
+    },
+    {
+        "question": "\"Yahoo\", \"Infoseek\" and \"Lycos\" are _________?",
+        "options": [
+            "Browsers",
+            "Search Engines",
+            "News Group",
+            "None of the above"
+        ],
+        "answer": "Search Engines",
+        "chosenAnswer": ""
+    }
+]
